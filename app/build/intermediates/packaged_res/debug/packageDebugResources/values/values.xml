@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gray_bg">#F6F6F6</color>
+    <color name="green">#2E7D32</color>
+    <color name="purple_500">#6750A4</color>
+    <color name="red">#C62828</color>
+    <color name="text_primary">#1F1F1F</color>
+    <color name="text_secondary">#666666</color>
+    <string name="app_name">Catatan Keuangan</string>
+    <style name="Theme.AplikasiKeuangan" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/purple_500</item>
+    </style>
+</resources>

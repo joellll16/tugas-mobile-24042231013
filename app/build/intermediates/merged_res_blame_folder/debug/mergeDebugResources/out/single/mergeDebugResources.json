@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.aplikasikeuangan.app-debug-10:/layout_activity_main.xml.flat",
+        "source": "com.example.aplikasikeuangan.app-main-12:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.aplikasikeuangan.app-debug-10:/drawable_card_bg.xml.flat",
+        "source": "com.example.aplikasikeuangan.app-main-12:/drawable/card_bg.xml"
+    },
+    {
+        "merged": "com.example.aplikasikeuangan.app-debug-10:/drawable_ic_launcher.xml.flat",
+        "source": "com.example.aplikasikeuangan.app-main-12:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.aplikasikeuangan.app-debug-10:/layout_item_transaksi.xml.flat",
+        "source": "com.example.aplikasikeuangan.app-main-12:/layout/item_transaksi.xml"
+    },
+    {
+        "merged": "com.example.aplikasikeuangan.app-debug-10:/layout_activity_tambah_transaksi.xml.flat",
+        "source": "com.example.aplikasikeuangan.app-main-12:/layout/activity_tambah_transaksi.xml"
+    }
+]

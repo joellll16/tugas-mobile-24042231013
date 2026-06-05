@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color gray_bg
+color green
+color purple_500
+color red
+color text_primary
+color text_secondary
+drawable card_bg
+drawable ic_launcher
+id btnSimpan
+id btnTambah
+id etJumlah
+id etNama
+id rbPemasukan
+id rbPengeluaran
+id rgTipe
+id rvTransaksi
+id tvJumlah
+id tvKosong
+id tvNama
+id tvPemasukan
+id tvPengeluaran
+id tvSaldo
+id tvTanggal
+id tvTipe
+layout activity_main
+layout activity_tambah_transaksi
+layout item_transaksi
+string app_name
+style Theme.AplikasiKeuangan

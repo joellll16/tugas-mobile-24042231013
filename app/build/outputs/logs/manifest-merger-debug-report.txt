@@ -1,0 +1,94 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:1:1-21:12
+INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:1:1-21:12
+INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:1:1-21:12
+INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:1:1-21:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\User\.gradle\caches\9.0.0\transforms\5e5fbaefd6014e9d7eb1a1acae8d9c7d\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\User\.gradle\caches\9.0.0\transforms\12ea862d87ff85613f2dd000a06dae44\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.5.0] C:\Users\User\.gradle\caches\9.0.0\transforms\922166b0d26fd6615bd26ebb0d8f5499\transformed\jetified-core-ktx-1.5.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\User\.gradle\caches\9.0.0\transforms\3637129c0c254af324a9134031b56a06\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.7.0] C:\Users\User\.gradle\caches\9.0.0\transforms\4c012025fbcb45ea9b2f1684c240b629\transformed\core-1.7.0\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\User\.gradle\caches\9.0.0\transforms\9e05868eeb6d2b39ac0993f5a04cff33\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] C:\Users\User\.gradle\caches\9.0.0\transforms\e4651279df42414352c330b6982e0a37\transformed\lifecycle-runtime-2.3.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\User\.gradle\caches\9.0.0\transforms\b607b5afc3a779d461d7871a717e56a6\transformed\core-runtime-2.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] C:\Users\User\.gradle\caches\9.0.0\transforms\8b1ae32c4ab63ad38ea757c6fffd7bed\transformed\jetified-annotation-experimental-1.1.0\AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:1:11-69
+application
+ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:2:5-20:19
+INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:2:5-20:19
+MERGED from [androidx.core:core:1.7.0] C:\Users\User\.gradle\caches\9.0.0\transforms\4c012025fbcb45ea9b2f1684c240b629\transformed\core-1.7.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.7.0] C:\Users\User\.gradle\caches\9.0.0\transforms\4c012025fbcb45ea9b2f1684c240b629\transformed\core-1.7.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\User\.gradle\caches\9.0.0\transforms\9e05868eeb6d2b39ac0993f5a04cff33\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\User\.gradle\caches\9.0.0\transforms\9e05868eeb6d2b39ac0993f5a04cff33\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.7.0] C:\Users\User\.gradle\caches\9.0.0\transforms\4c012025fbcb45ea9b2f1684c240b629\transformed\core-1.7.0\AndroidManifest.xml:24:18-86
+	android:supportsRtl
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:5:9-41
+	android:roundIcon
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:6:9-50
+	android:icon
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:4:9-45
+	android:allowBackup
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:3:9-35
+	android:theme
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:8:9-54
+activity#com.example.aplikasikeuangan.TambahTransaksiActivity
+ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:9:9-11:40
+	android:exported
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:11:13-37
+	android:name
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:10:13-52
+activity#com.example.aplikasikeuangan.MainActivity
+ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:12:9-19:20
+	android:exported
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:14:13-36
+	android:name
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:13:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:15:13-18:29
+action#android.intent.action.MAIN
+ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:16:17-69
+	android:name
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:16:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:17:17-77
+	android:name
+		ADDED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml:17:27-74
+uses-sdk
+INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml
+INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\User\.gradle\caches\9.0.0\transforms\5e5fbaefd6014e9d7eb1a1acae8d9c7d\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\User\.gradle\caches\9.0.0\transforms\5e5fbaefd6014e9d7eb1a1acae8d9c7d\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\User\.gradle\caches\9.0.0\transforms\12ea862d87ff85613f2dd000a06dae44\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\User\.gradle\caches\9.0.0\transforms\12ea862d87ff85613f2dd000a06dae44\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.5.0] C:\Users\User\.gradle\caches\9.0.0\transforms\922166b0d26fd6615bd26ebb0d8f5499\transformed\jetified-core-ktx-1.5.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.core:core-ktx:1.5.0] C:\Users\User\.gradle\caches\9.0.0\transforms\922166b0d26fd6615bd26ebb0d8f5499\transformed\jetified-core-ktx-1.5.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\User\.gradle\caches\9.0.0\transforms\3637129c0c254af324a9134031b56a06\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\User\.gradle\caches\9.0.0\transforms\3637129c0c254af324a9134031b56a06\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.7.0] C:\Users\User\.gradle\caches\9.0.0\transforms\4c012025fbcb45ea9b2f1684c240b629\transformed\core-1.7.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.7.0] C:\Users\User\.gradle\caches\9.0.0\transforms\4c012025fbcb45ea9b2f1684c240b629\transformed\core-1.7.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\User\.gradle\caches\9.0.0\transforms\9e05868eeb6d2b39ac0993f5a04cff33\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\User\.gradle\caches\9.0.0\transforms\9e05868eeb6d2b39ac0993f5a04cff33\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] C:\Users\User\.gradle\caches\9.0.0\transforms\e4651279df42414352c330b6982e0a37\transformed\lifecycle-runtime-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] C:\Users\User\.gradle\caches\9.0.0\transforms\e4651279df42414352c330b6982e0a37\transformed\lifecycle-runtime-2.3.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\User\.gradle\caches\9.0.0\transforms\b607b5afc3a779d461d7871a717e56a6\transformed\core-runtime-2.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\User\.gradle\caches\9.0.0\transforms\b607b5afc3a779d461d7871a717e56a6\transformed\core-runtime-2.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] C:\Users\User\.gradle\caches\9.0.0\transforms\8b1ae32c4ab63ad38ea757c6fffd7bed\transformed\jetified-annotation-experimental-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] C:\Users\User\.gradle\caches\9.0.0\transforms\8b1ae32c4ab63ad38ea757c6fffd7bed\transformed\jetified-annotation-experimental-1.1.0\AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\ apkkeuangan\AplikasiKeuanganAndroid\app\src\main\AndroidManifest.xml
